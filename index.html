@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <!-- All CSS files should be linked here -->
+     <link rel="stylesheet" href="css/style.css">
+    <!-- All CSS files should be linked here -->
+</head>
+<body>
+    <!-- Header part starts from here -->
+    <header>
+        <div class="logo">Timeless Watches</div>
+        <div class="search_bar">
+            <input type="text" placeholder="Search...">
+            <button>🔍</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Brands</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Header part ends from here -->
+
+    <!-- Container part starts from here -->
+    <div class="product_container">
+        <div class="product_gallery">
+            <img id="main-image" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/1.jpg?5491" alt="Luxury Watch">
+            <div class="thumbnails">
+                <img onclick="changeImage('https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/2.jpg?5491')" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/2.jpg?5491" alt="Thumbnail 1">
+                <img onclick="changeImage('https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/5.jpg?5491')" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/5.jpg?5491" alt="Thumbnail 2">
+                <img onclick="changeImage('https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/7.jpg?5491')" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/7.jpg?5491" alt="Thumbnail 3">
+                <img onclick="changeImage('https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/2.jpg?5491')" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/2.jpg?5491" alt="Thumbnail 1">
+                <img onclick="changeImage('https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/5.jpg?5491')" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/5.jpg?5491" alt="Thumbnail 2">
+                <img onclick="changeImage('https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/7.jpg?5491')" src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/26/1542852/7.jpg?5491" alt="Thumbnail 3">
+            </div>
+        </div>
+
+        <div class="product_details">
+            <h1>Elegant Luxury Watch</h1>
+            <p class="brand">PRESTIGE TIME CO.</p>
+            <p class="price">
+                <span class="current_price">$499.99</span>
+                <span class="old_price">$799.99</span>
+                <span class="discount">38% OFF</span>
+            </p>
+            <p class="description">
+                This luxurious timepiece combines elegance with precision craftsmanship. Perfect for formal occasions or everyday wear, it features premium materials and impeccable design.
+            </p>
+            
+            <!-- Ratings section part should be here -->
+            <div class="ratings">
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <p>Rated 4.8/5 (256 reviews)</p>
+            </div>
+            
+            <div class="quantity_selector">
+                <button onclick="decreaseQuantity()">-</button>
+                <input type="number" id="quantity" value="1" min="1">
+                <button onclick="increaseQuantity()">+</button>
+            </div>
+            <button class="add_to_cart">Add to Bag</button>
+
+            <!-- Promotional section part should be here -->
+            <div class="promotion">
+                <h3>Limited-Time Offer!</h3>
+                <p>Get an additional 10% off your first purchase when you sign up for our newsletter.</p>
+                <button class="promo_btn">Sign Up Now</button>
+            </div>
+        </div>
+    </div>
+    <!-- Container part ends from here -->
+
+    <!-- Footer part starts from here  -->
+    <footer>
+        <p>&copy; 2025 Timeless Watches. Crafted for Excellence.</p>
+    </footer>
+    <!-- Footer part ends from here -->
+
+    <!-- All JS files should be linked here -->
+     <script src="js/script.js"></script>
+    <!-- All JS files should be linked here -->
+</body>
+</html>
